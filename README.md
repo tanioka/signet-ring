@@ -1,5 +1,7 @@
 # signet-ring — Sign のもう一つの実装
 
+> **このリポジトリは止めました(2026-12-02)。** 直しは [tanioka/ring-of-signs](https://github.com/tanioka/ring-of-signs) の `signet-ring/` に入れます。ここの `main`(a9fe5fc まで)は ring-of-signs の PR #28 で履歴ごと混ぜ済みです。ring-of-signs では、ここの `tests/cases78`〜`cases85` を `cases86`〜`cases93` に、問いの N20 を N24 に付け替えています。
+
 [Sign](https://github.com/johnny-shaman/Sign) の alpha1 を、Python のインタープリタと AArch64 のコンパイラで実装したもの。
 仕様は johnny-shaman/Sign の `documents/`（最上位）と `alpha1/docs`（R・V の規則）に従う。仕様は設計者のもので、実装が仕様と食い違えば実装を直す。
 
